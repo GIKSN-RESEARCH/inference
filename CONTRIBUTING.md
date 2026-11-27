@@ -1,0 +1,42 @@
+# Contributing
+
+The [org-wide contribution rules](https://github.com/GIKSN-RESEARCH/.github/blob/main/CONTRIBUTING.md) apply here.
+
+## Where things go
+
+| Path | Contents |
+| --- | --- |
+| `research/` | Research notes, experiments and how to run them on Kaggle |
+| `rfcs/` | Design proposals and decisions |
+| `crates/` | The engine, one crate per concern. Empty until designs are accepted |
+| `docs/ROADMAP.md` | The planned order of work |
+
+## Commands
+
+```bash
+cargo fmt --all
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
+```
+
+Once GPU tests exist, run them with:
+
+```bash
+cargo test --workspace --features gpu
+```
+
+## Unsafe code
+
+Only `giksn-kernels` and `giksn-gpu` may use unsafe code. Everywhere else `unsafe_code` is denied. Each unsafe block will need a `// SAFETY:` comment explaining why it is sound.
+
+## Correctness first
+
+No optimisation will be merged unless the golden reference test still passes. Tests will state their tolerances next to the assertion. Tolerances will loosen only where precision really drops.
+
+## Reference hardware
+
+See [reference hardware](research/hardware.md). Record the hardware and environment with every measurement.
+
+## Running research on Kaggle
+
+See [the Kaggle guide](research/kaggle/README.md).
