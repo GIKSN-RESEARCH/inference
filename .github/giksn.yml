@@ -13,4 +13,4 @@ areas:
   server: [crates/server/**]
   bench: [crates/bench/**]
   research: [research/**]
-  rfc: [rfcs/**]
+  rfp: [rfps/**]
