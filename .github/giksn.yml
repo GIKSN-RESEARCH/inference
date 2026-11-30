@@ -1,0 +1,16 @@
+version: 1
+dry_run: false
+profile: rust
+policy:
+  gpu_paths: [crates/kernels/**, crates/gpu/**, crates/engine/**, crates/bench/**]
+unsafe:
+  allowed_crates: [kernels, gpu]
+areas:
+  model: [crates/model/**]
+  kernels: [crates/kernels/**]
+  gpu: [crates/gpu/**]
+  engine: [crates/engine/**]
+  server: [crates/server/**]
+  bench: [crates/bench/**]
+  research: [research/**]
+  rfp: [rfps/**]
