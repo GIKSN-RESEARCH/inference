@@ -20,7 +20,7 @@ The first target is a single consumer GPU with 8 GB of memory.
 | Path | Contents |
 | --- | --- |
 | `research/` | Research notes, experiments and how to run them on Kaggle |
-| `rfcs/` | Design proposals and decisions |
+| `rfps/` | Design proposals and decisions |
 | `crates/` | The engine, one crate per concern. Empty until designs are accepted |
 | `docs/ROADMAP.md` | The planned order of work |
 
