@@ -3,6 +3,7 @@ name = "giksn-model"
 description = "Model configs, safetensors loading, tokenizer and the CPU reference forward pass. Planned."
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
 publish.workspace = true

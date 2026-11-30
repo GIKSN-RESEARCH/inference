@@ -17,6 +17,9 @@ The [org-wide contribution rules](https://github.com/GIKSN-RESEARCH/.github/blob
 cargo fmt --all
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
+RUSTDOCFLAGS="-D warnings" cargo doc --workspace --no-deps
+cargo +1.85.0 test --workspace --locked
+cargo deny check
 ```
 
 Once GPU tests exist, run them with:
@@ -27,7 +30,7 @@ cargo test --workspace --features gpu
 
 ## Unsafe code
 
-Only `giksn-kernels` and `giksn-gpu` may use unsafe code. Everywhere else `unsafe_code` is denied. Each unsafe block will need a `// SAFETY:` comment explaining why it is sound.
+Only `giksn-kernels` and `giksn-gpu` may use unsafe code. Everywhere else `unsafe_code` is forbidden. Each unsafe block will need a `// SAFETY:` comment explaining why it is sound.
 
 ## Correctness first
 
@@ -40,3 +43,7 @@ See [reference hardware](research/hardware.md). Record the hardware and environm
 ## Running research on Kaggle
 
 See [the Kaggle guide](research/kaggle/README.md).
+
+## Foundation rollout
+
+The governance callers pin a reviewed central commit. Metadata and label writers default to dry run. Required status settings and rulesets still need maintainer rollout. See the [shared maintainer guide](https://github.com/GIKSN-RESEARCH/.github/blob/main/MAINTAINERS.md). Rust 1.85.0 is the minimum supported version. GPU fixtures are not run on hosted CI.

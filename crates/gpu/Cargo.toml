@@ -3,6 +3,7 @@ name = "giksn-gpu"
 description = "Device and stream management, memory allocation and safe launch wrappers. Planned."
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
 publish.workspace = true
@@ -13,6 +14,8 @@ missing_docs = "warn"
 
 [lints.clippy]
 all = { level = "warn", priority = -1 }
+
+undocumented_unsafe_blocks = "deny"
 
 [features]
 gpu = []
