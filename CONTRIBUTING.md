@@ -44,6 +44,6 @@ See [reference hardware](research/hardware.md). Record the hardware and environm
 
 See [the Kaggle guide](research/kaggle/README.md).
 
-## Foundation rollout
+## Governance checks
 
-The governance callers pin a reviewed central commit. Metadata and label writers default to dry run. Required status settings and rulesets still need maintainer rollout. See the [shared maintainer guide](https://github.com/GIKSN-RESEARCH/.github/blob/main/MAINTAINERS.md). Rust 1.85.0 is the minimum supported version. GPU fixtures are not run on hosted CI.
+The governance callers pin a reviewed central commit. A bot updates PR guidance and syncs label definitions. Manual label runs preview by default. During solo maintenance, PRs enter the squash queue after the required checks pass and review threads are resolved. See the [shared maintainer guide](https://github.com/GIKSN-RESEARCH/.github/blob/main/MAINTAINERS.md). Rust 1.85.0 is the minimum supported version. GPU fixtures are not run on hosted CI.
