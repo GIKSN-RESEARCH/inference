@@ -1,4 +1,4 @@
-# RFC 0001: Engine architecture
+# RFP 0001: Engine architecture
 
 - Status: Draft
 - Author: @SiddharthManjul
